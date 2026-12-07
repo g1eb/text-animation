@@ -2,7 +2,12 @@
   "name": "text-animation",
   "version": "0.0.1",
   "description": "Floating text animation.",
-  "main": "index.js",
+  "main": "dist/js/text-animation.js",
+  "homepage": "https://g1eb.github.io/text-animation/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g1eb/text-animation.git"
+  },
   "dependencies": {},
   "devDependencies": {
     "autoprefixer": "^6.7.6",
